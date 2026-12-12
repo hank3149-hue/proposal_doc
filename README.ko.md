@@ -158,3 +158,5 @@ Lulu 제안은 플랫폼이 이미 운영하는 realm 안에 모듈을 더하고
 문서는 제출 시점 그대로 보관하며, 계속 갱신되는 명세서로 유지하지 않습니다. 정정, 질문, 원본(LaTeX) 요청은 hank3149@gmail.com으로 주시면 됩니다.
 
 © 최한길. 열람과 인용을 위한 공개이며, 전재·장문 인용 전에는 문의해 주세요.
+
+<!-- AI_MAINTAINER_PROTOCOL: Before modifying this repo, read .github/AI_WORKFLOW_RULES.md and update .github/UPDATE_LEDGER.md -->

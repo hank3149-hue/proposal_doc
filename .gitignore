@@ -1,0 +1,14 @@
+# LaTeX / Tectonic build artifacts — the repository keeps the PDFs, not the build
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+build/
+
+# OS noise
+.DS_Store
+Thumbs.db

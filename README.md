@@ -158,3 +158,5 @@ Handlers accept or decline missions themselves; the system only proposes routes 
 Documents are kept as they were submitted and are not maintained as living specifications. Corrections, questions and requests for the original sources (LaTeX) go to hank3149@gmail.com.
 
 © Hankil Choi. Published for reading and citation; please ask before republishing or quoting at length.
+
+<!-- AI_MAINTAINER_PROTOCOL: Before modifying this repo, read .github/AI_WORKFLOW_RULES.md and update .github/UPDATE_LEDGER.md -->
