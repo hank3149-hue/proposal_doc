@@ -1,7 +1,7 @@
 # Proposal Archive — Hankil Choi
 
 **Independent engineering, policy, and product proposals submitted to platforms and institutions.**
-Fifteen documents, eleven projects, 300 pages — written in English and Korean.
+Sixteen documents, twelve projects, 337 pages — written in English and Korean.
 
 [한국어 버전은 여기 →](README.ko.md)
 
@@ -33,6 +33,7 @@ Every document here was written and submitted on my own initiative. None of them
 | 09 | **Upwork** — Connects pay-to-apply | A verified freelancer with no revenue must pay to fail repeatedly before earning, and Connects are not returned when the client rejects, hires elsewhere, the job expires, or the freelancer withdraws; as proposal generation becomes cheap, cash friction gets weaker as anti-spam and more regressive as access control | Mechanism-design reform rather than a price complaint: a non-cash path to minimum viable participation, risk-aware pricing, no-hire refunds, outcome-contingent charging and symmetric client-seriousness controls, all kept inside the real constraint of scarce client attention. Nine economic cases, scenario network with a 4D cross-check, six adversarial objections answered, pre-registered experiment, break-even case, policy stack, risk register, falsification list | 23 p · EN | [PDF](09-upwork-connects/Upwork_Connects_Reform_Proposal_v3.0_EN.pdf) |
 | 10 | **Royal & Company (로얄앤컴퍼니)** — sanitary ware | Urinal splashback is managed by the user's aim and by cleaning rather than by the shape of the fixture; the 2025 *PNAS Nexus* result that low impact angles suppress splash invites "make it deeper", which raises impact speed and creates secondary splash at the bottom | DeepCore: deep capture + tangential guidance + anti-rebound pocket + hidden offset drain in five subsystems, every dimension stated as a verification target rather than a performance claim, an FMEA ahead of optimisation, acknowledged prior art (US7992231B2, US10612226B2) with a required FTO review, and three-phase verification from CFD/VOF through a transparent prototype to quantitative splash-mass testing | 28 p · KO | [PDF](10-royalbath-deepcore/DeepCore_Urinal_Design_Proposal_KO.pdf) |
 | 11 | **Sogang University** — integrated-login incident | After the 14 August 2026 disclosure of roughly 180,000 leaked login records, public material could not establish the attack type, the nature of the stored password, the gap between occurrence and detection, privileged-account separation or bulk-export traceability — the items that decide which controls come first | Separates public fact from inference, lists seven items only the institution can confirm, sets the PIPA and security-standard baseline, designs IAM / phishing-resistant MFA / PAM / DB audit / SIEM with a threat-to-test traceability table, governs AI-assisted operations on an A0–A5 autonomy ladder, maps to NIST CSF 2.0, and runs a 100-day, seven-gate roadmap with a Day-100 scorecard | 35 p · KO | [PDF](11-sogang-security-upgrade/Sogang_Security_Upgrade_Proposal_v4.6_KO.pdf) |
+| 12 | **Pickle** — personal AI agent architecture | Moving execution onto the device frees the user from handing over passwords, but it does not make a personal assistant: everyone still receives the same assistant, phone and desktop stay separate, attaching a tool means staying inside a list the company built, and personal data rests on "trust us" — while personalisation, cross-device and MCP each create a trust problem of their own | Four axes on one execution layer: per-user `.skill`, plugin and instruction packages that run only inside that user's account and devices and are never marketplace-shared or used for shared training; end-to-end encrypted cross-device handover under a single-writer lease; MCP as a first-class citizen with tool annotations mapped upward to permission levels; zero-leak defined as four invariants and enforced with a hardware keystore, E2EE, outbound DLP, skill sandboxing and a local hash-chain audit, then checked by red team. Each axis states what it does not guarantee and which condition disables it | 37 p · KO | [PDF](12-pickle-agent-architecture/Pickle_Architecture_Upgrade_Proposal_KO.pdf) |
 
 Folder names carry the sequence number; each folder has its own README with metadata, section map, and submission record.
 
@@ -40,7 +41,7 @@ Folder names carry the sequence number; each folder has its own README with meta
 
 ## What these documents have in common
 
-The eleven projects address unrelated domains — subscription economics, social-graph privacy, authentication, runtime security, field operations, speech pipelines, admission policy, generative-3D production quality, marketplace mechanism design, industrial product design, and security after an incident — but they are built on the same five commitments.
+The twelve projects address unrelated domains — subscription economics, social-graph privacy, authentication, runtime security, field operations, speech pipelines, admission policy, generative-3D production quality, marketplace mechanism design, industrial product design, security after an incident, and personal agent architecture — but they are built on the same five commitments.
 
 **1. Evidence discipline before persuasion.**
 Each document separates what is officially verifiable, what is inferred from it, and what only the recipient can confirm. Appendix-level source logs, an explicit "claims this proposal does not make" section, and a stated evidence cut-off date. Where public data cannot settle a question, the document says so instead of estimating silently.
@@ -71,6 +72,7 @@ Handlers accept or decline missions themselves; the system only proposes routes 
 - **Platform economics and mechanism design:** 09 (Upwork) — a fee reform argued inside the platform's own constraints.
 - **Product and industrial design:** 10 (Royal & Company) — turning a physics result into a verifiable product concept.
 - **Security after an incident:** 11 (Sogang) — what an outside observer can and cannot establish, and what to do first.
+- **Personal agent architecture:** 12 (Pickle) — turning "zero leak" and personalisation from claims into invariants with off-switches.
 
 ---
 
