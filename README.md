@@ -159,4 +159,4 @@ Documents are kept as they were submitted and are not maintained as living speci
 
 © Hankil Choi. Published for reading and citation; please ask before republishing or quoting at length.
 
-<!-- AI_MAINTAINER_PROTOCOL: Before modifying this repo, read .github/AI_WORKFLOW_RULES.md and update .github/UPDATE_LEDGER.md -->
+<!-- MAINTAINER_GUIDE: Before adding or updating proposals in this repository, read .github/REPO_GUIDE.md and append a row to .github/CHANGELOG.md. -->

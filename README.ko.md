@@ -159,4 +159,4 @@ Lulu 제안은 플랫폼이 이미 운영하는 realm 안에 모듈을 더하고
 
 © 최한길. 열람과 인용을 위한 공개이며, 전재·장문 인용 전에는 문의해 주세요.
 
-<!-- AI_MAINTAINER_PROTOCOL: Before modifying this repo, read .github/AI_WORKFLOW_RULES.md and update .github/UPDATE_LEDGER.md -->
+<!-- MAINTAINER_GUIDE: Before adding or updating proposals in this repository, read .github/REPO_GUIDE.md and append a row to .github/CHANGELOG.md. -->

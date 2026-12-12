@@ -2,12 +2,12 @@
 """verify_repo.py — proposal_doc self-check.
 
 Checks, in this order:
-  1. required entry documents exist, and the hidden AI pointer is in both READMEs
+  1. required entry documents exist, and the hidden maintainer pointer is in both READMEs
   2. root timeline tables: numbering, descending order, submit dates, folder + link existence
   3. README.md and README.ko.md are structurally identical (same numbers, same links)
   4. PDF detail table: numbers exist in the timeline, links resolve
   5. every numbered folder README starts with its own number
-  6. UPDATE_LEDGER.md parses and its "next number" matches max+1
+  6. CHANGELOG.md parses and its "next number" matches max+1
   7. personal-data scan over tracked Markdown files
 
 Usage:
@@ -31,11 +31,10 @@ DETAIL_HEADINGS = ("## The 12 PDF proposals in detail", "## PDF 제안서 12종"
 REQUIRED = [
     "README.md",
     "README.ko.md",
-    "AGENTS.md",
-    ".github/AI_WORKFLOW_RULES.md",
-    ".github/UPDATE_LEDGER.md",
+    ".github/REPO_GUIDE.md",
+    ".github/CHANGELOG.md",
 ]
-POINTER = "AI_MAINTAINER_PROTOCOL"
+POINTER = "MAINTAINER_GUIDE"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}\*?$")
 LINK_RE = re.compile(r"\]\(([^)]+)\)")
 COMPAT_FOLDER = "02-meta-instagram-threads"
@@ -215,27 +214,27 @@ def check_folder_headers() -> None:
             fail(f"[structure] {folder}/README.md: first heading does not start with '# {n:02d}': {first[:60]!r}")
 
 
-def check_ledger(max_num: int) -> None:
-    text = read(".github/UPDATE_LEDGER.md")
+def check_changelog(max_num: int) -> None:
+    text = read(".github/CHANGELOG.md")
     if text is None:
         return
     m = re.search(r"\*\*다음 번호\*\*\s*\|\s*\*\*(\d+)\*\*", text)
     if not m:
         m = re.search(r"다음 번호[^\n]*?(\d{1,3})", text)
     if not m:
-        warn("[ledger] could not find the next-number field")
+        warn("[changelog] could not find the next-number field")
     elif int(m.group(1)) != max_num + 1:
-        fail(f"[ledger] next number says {m.group(1)} but max folder number + 1 is {max_num + 1}")
+        fail(f"[changelog] next number says {m.group(1)} but max folder number + 1 is {max_num + 1}")
 
-    rows = table_rows(text, ("## 장부",))
+    rows = table_rows(text, ("## 변경 기록", "## Changelog"))
     if not rows:
-        fail("[ledger] no ledger table found")
+        fail("[changelog] no changelog table found")
         return
     if not DATE_RE.match(rows[0][0]):
-        fail(f"[ledger] the top row does not start with a date: {rows[0][0]!r}")
+        fail(f"[changelog] the top row does not start with a date: {rows[0][0]!r}")
     for row in rows:
-        if len(row) < 5:
-            fail(f"[ledger] row has {len(row)} columns, expected 5: {row[:2]}")
+        if len(row) < 4:
+            fail(f"[changelog] row has {len(row)} columns, expected 4: {row[:2]}")
 
 
 SENSITIVE = [
@@ -324,7 +323,7 @@ def main() -> int:
     check_folder_headers()
 
     if folders:
-        check_ledger(max(folders))
+        check_changelog(max(folders))
         in_table = set(owned.get("README.md", []))
         extra = sorted(set(folders) - in_table)
         if extra:

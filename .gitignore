@@ -1,4 +1,4 @@
-# LaTeX / Tectonic build artifacts — the repository keeps the PDFs, not the build
+# Document build artifacts — the repository keeps the PDFs, not the build
 *.aux
 *.log
 *.toc
