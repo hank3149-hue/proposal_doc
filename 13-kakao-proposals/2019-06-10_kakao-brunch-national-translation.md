@@ -1,10 +1,10 @@
-# 안녕하세요. 카카오브런치 작가 최한길입니다. 카카오브런치에 건의사항 하나 보내드립니다.
+# 카카오브런치: 발행한 글의 국가별 자동 번역 / Kakao Brunch: per-country translation of published posts
 
 | | |
 |---|---|
 | **Submitted** | 2019-06-10 12:36 KST (10 June 2019) |
 | **Recipient** | Kakao Brunch (brunch.kakao@brunch.co.kr) |
-| **Channel** | NAVER Mail — NAVER Mail, Sent Messages, UID 40853 |
+| **Channel** | NAVER Mail — Sent Messages, UID 40853 |
 | **Language** | Korean |
 | **Type** | Independent feature, policy or product proposal (text only, no attachment) |
 
