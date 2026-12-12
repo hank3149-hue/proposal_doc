@@ -7,6 +7,7 @@
 | **Recipient** | Lulu Press, Inc. — Product, Platform Engineering, and Creator Experience |
 | **Document** | [`Lulu_2FA_and_Creator_UX_Proposal_EN.pdf`](./Lulu_2FA_and_Creator_UX_Proposal_EN.pdf) |
 | **Date** | 3 December 2026 · Version 1.0, first submission |
+| **Submitted** | 2026-12-03 |
 | **Length** | 27 pages |
 | **Language** | English |
 | **Type** | Formal author proposal: security architecture and creator experience |

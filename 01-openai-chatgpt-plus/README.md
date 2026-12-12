@@ -5,6 +5,7 @@
 | **Recipient** | OpenAI — ChatGPT Product, Pricing, Finance, Inference Infrastructure, Trust & Safety leadership |
 | **Document** | [`Protected_Advanced_Chat_Policy_Proposal.pdf`](./Protected_Advanced_Chat_Policy_Proposal.pdf) |
 | **Date** | 9 December 2026 |
+| **Submitted** | 2026-12-09 |
 | **Length** | 21 pages |
 | **Language** | English |
 | **Type** | Independent policy and systems-engineering proposal |

@@ -7,6 +7,7 @@
 | **Recipient** | 피클(Pickle) 제품·플랫폼·보안·개인정보 담당팀 |
 | **Documents** | [`Pickle_Architecture_Upgrade_Proposal_KO.pdf`](./Pickle_Architecture_Upgrade_Proposal_KO.pdf) — 37 pages (redacted public copy; see the privacy note) |
 | **Date** | 1 December 2026 |
+| **Submitted** | 2026-12-01 17:06 KST |
 | **Language** | Korean |
 | **Type** | External architecture proposal / request for comments (not commissioned; no internal code or system prompt was requested or used) |
 | **Submission record** | Emailed 1 December 2026, 17:06 KST, to `contact@pickle.com` with the subject *[기능 건의] 피클(Pickle) 차세대 에이전트 아키텍처 제안 — 온디바이스 앱 실행 · 개인 격리 스킬 · 크로스 디바이스 · MCP · 제로 리크 보안 (A4 37쪽)*, as `Pickle_Architecture_Upgrade_Proposal.pdf` (365,568 bytes). |
@@ -58,4 +59,4 @@ Each axis states what it guarantees, what it does not guarantee, and **which con
 
 ## Privacy note
 
-The submitted file contained the author's mobile number (`010-2056-3149`) printed in two places — the cover contact row and the contact line of §16.3. **This public copy has those two occurrences removed and nothing else changed**; the email address (hank3149@gmail.com) and the Pickle ID (@hank3149) are kept, the body, table of contents and footers are unchanged, and the page count remains 37. The document otherwise contains only the author's name (최한길 / Hankil Choi), degree (서강대학교 가상융합전문대학원 석사) and email — no home address, resident registration number, date of birth, account number, device identifier or any other person's data. No internal Pickle code, system prompt or non-public material appears in it.
+The submitted file contained the author's mobile number printed in two places — the cover contact row and the contact line of §16.3. **This public copy has those two occurrences removed and nothing else changed**; the email address (hank3149@gmail.com) and the Pickle ID (@hank3149) are kept, the body, table of contents and footers are unchanged, and the page count remains 37. The document otherwise contains only the author's name (최한길 / Hankil Choi), degree (서강대학교 가상융합전문대학원 석사) and email — no home address, resident registration number, date of birth, account number, device identifier or any other person's data. No internal Pickle code, system prompt or non-public material appears in it.

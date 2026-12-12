@@ -8,6 +8,7 @@ Using the October 2026 PHP critical-RCE disclosures as a case study for asset vi
 | **Recipient** | Lovable — platform, security, and infrastructure engineering |
 | **Document** | [`Lovable_Runtime_Vulnerability_Assurance_Proposal_EN.pdf`](./Lovable_Runtime_Vulnerability_Assurance_Proposal_EN.pdf) |
 | **Date** | 25 October 2026 (evidence cut-off: October 2026) |
+| **Submitted** | 2026-10-25 02:18 KST |
 | **Length** | 18 pages |
 | **Language** | English |
 | **Type** | Engineering proposal (independent) |

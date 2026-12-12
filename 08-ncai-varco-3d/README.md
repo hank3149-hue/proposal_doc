@@ -7,6 +7,7 @@
 | **Recipient** | NC AI — VARCO 3D 연구·개발 및 제품 담당팀 |
 | **Documents** | [`VARCO_3D_Proposal_v3.0_KO.pdf`](./VARCO_3D_Proposal_v3.0_KO.pdf) — 15 pages |
 | **Date** | 1 December 2026 |
+| **Submitted** | 2026-12-01 11:00 KST |
 | **Language** | Korean |
 | **Type** | External, research-based engineering proposal (not commissioned) |
 | **Submission record** | Emailed 1 December 2026, 11:00 KST, to `varco-3d@ncsoft.com` with the subject *[사용자·연구자 건의 제안서] VARCO 3D 2.0 실무 파이프라인(Unity·Unreal 반입) 활용성 관련 의견 드립니다*, as `VARCO_3D_Proposal_v3_0.pdf` (218,266 bytes). No reply was requested; the document asks only that the two-page executive summary be read. |

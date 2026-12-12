@@ -7,6 +7,7 @@
 | **Recipient** | 서강대학교 국제처 국제학생팀, 입학처, 홍보담당부서 |
 | **Documents** | [`Sogang_Refugee_Admission_Policy_Proposal_KO.pdf`](./Sogang_Refugee_Admission_Policy_Proposal_KO.pdf) — 20 pages (본 제안서)<br>[`Sogang_Refugee_Admission_Summary_1p_KO.pdf`](./Sogang_Refugee_Admission_Summary_1p_KO.pdf) — 1 page (요약) |
 | **Date** | 26 October 2026 |
+| **Submitted** | 2026-10-26 18:11 KST |
 | **Language** | Korean |
 | **Type** | Institutional policy and operations proposal |
 | **Submission record** | Emailed 26 October 2026 with the subject *[정책 제안 및 검토 요청] 외국인 난민전형·프란치스코 장학제도 운영 고도화 제안*, as `서강대_난민전형_운영고도화제안서_최한길.pdf` and `서강대_난민전형_운영고도화제안_1쪽요약.pdf`. |

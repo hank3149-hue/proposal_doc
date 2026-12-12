@@ -7,6 +7,7 @@
 | **Recipient** | 로얄앤컴퍼니(주) · Royal & Company Co., Ltd. — 위생도기 연구개발·제품개발·디자인·상품기획 담당 부서 |
 | **Documents** | [`DeepCore_Urinal_Design_Proposal_KO.pdf`](./DeepCore_Urinal_Design_Proposal_KO.pdf) — 28 pages (front matter in roman numerals, 20 numbered) |
 | **Date** | 13 September 2026 |
+| **Submitted** | 2026-09-13 13:08 KST |
 | **Language** | Korean |
 | **Type** | Technical design proposal for a product concept (not commissioned, not a patent filing) |
 | **Submission record** | Emailed 13 September 2026, 13:08 KST, to `shop@iroyalbath.com` with the subject *[기술·제품개발 제안] 초저비산 남성 소변기 DeepCore 설계 제안 – 최한길*, as `deepcore_royalbath_proposal.pdf` (2,363,375 bytes). The accompanying mail asked that it reach the sanitary-ware R&D, product development, design or product planning team. |

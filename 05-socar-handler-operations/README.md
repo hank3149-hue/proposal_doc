@@ -7,6 +7,7 @@ Two documents submitted to SOCAR on the same day, addressing the same population
 | **Recipient** | SOCAR (쏘카) — operations and service planning |
 | **Documents** | ① [`SOCAR_Handler_Operations_Improvement_KO.pdf`](./SOCAR_Handler_Operations_Improvement_KO.pdf) — 16 pages<br>② [`SOCAR_Handler_Day_Route_Orchestration_KO.pdf`](./SOCAR_Handler_Day_Route_Orchestration_KO.pdf) — 25 pages |
 | **Date** | 26 October 2026 (both) |
+| **Submitted** | 2026-10-26 14:14 KST |
 | **Language** | Korean |
 | **Type** | Operations improvement proposal · vehicle-operations/dispatch product proposal |
 

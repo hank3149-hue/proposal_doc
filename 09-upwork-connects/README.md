@@ -7,6 +7,7 @@
 | **Recipient** | Upwork — Product, Marketplace, Trust & Safety, Growth, Economics and Leadership teams |
 | **Documents** | [`Upwork_Connects_Reform_Proposal_v3.0_EN.pdf`](./Upwork_Connects_Reform_Proposal_v3.0_EN.pdf) — 23 pages (19 numbered; cover, front matter, appendices) |
 | **Date** | 27 September 2026 |
+| **Submitted** | 2026-09-27 18:49 KST |
 | **Language** | English |
 | **Type** | Independent marketplace engineering and product-policy proposal (non-confidential, not commissioned) |
 | **Submission record** | Emailed 27 September 2026, 18:49 KST, to `support@upwork.com` and `press@upwork.com` with the subject *Formal Product Feedback: Connects Reform Proposal and Broken Feedback Submission Path*, as `Upwork_Connects_Success_Aligned_Marketplace_Proposal_v3.0.pdf` (366,312 bytes) together with three screenshots documenting a failure in Upwork's own feedback-submission path. |

@@ -7,6 +7,7 @@
 | **Recipient** | Vimosoft / VLLO Product & Engineering Team |
 | **Documents** | [`VLLO_AI_Subtitle_Proposal_EN_v1.1.pdf`](./VLLO_AI_Subtitle_Proposal_EN_v1.1.pdf) — 19 pages · [`VLLO_AI_Subtitle_Proposal_KO_v1.1.pdf`](./VLLO_AI_Subtitle_Proposal_KO_v1.1.pdf) — 20 pages |
 | **Date** | 10 September 2026 |
+| **Submitted** | 2026-09-10 16:56 KST |
 | **Version** | Proposal v1.1 (Visual Engineering Revision) |
 | **Language** | English + Korean |
 | **Type** | Product / AI engineering technical proposal |

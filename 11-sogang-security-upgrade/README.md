@@ -7,6 +7,7 @@
 | **Recipient** | 서강대학교 개인정보보호 담당 부서(`privacy@sogang.ac.kr`) 및 웹·정보시스템 운영 부서(`webadmin@sogang.ac.kr`) |
 | **Documents** | [`Sogang_Security_Upgrade_Proposal_v4.6_KO.pdf`](./Sogang_Security_Upgrade_Proposal_v4.6_KO.pdf) — 35 pages (Version 4.6 FINAL) |
 | **Date** | 16 August 2026 |
+| **Submitted** | 2026-08-16 09:25 KST (v4.6 FINAL 14:05) |
 | **Language** | Korean |
 | **Type** | Institutional security reference proposal based on public sources (not a forensic report, legal opinion, or vendor pitch) |
 | **Submission record** | Emailed 16 August 2026 with the subject *[보안 개선 참고자료] 통합 로그인 개인정보 유출 사고 관련 보안체계 점검·고도화 제안*: v4.1 at 09:25 to `privacy@sogang.ac.kr`; v4.4 at 10:25 (privacy) and 10:42 (`webadmin`); v4.5 at 13:09 to both; and the archived **v4.6 FINAL** at 14:05 to both, as `Sogang_Security_Upgrade_Proposal_v4.6_FINAL.pdf` (1,053,575 bytes). |

@@ -4,7 +4,8 @@
 |---|---|
 | **Recipient** | Meta — Instagram and Threads Product, Trust & Safety, Privacy, and leadership |
 | **Documents** | [`Meta_Public_Account_Privacy_Control_Proposal_EN.pdf`](./Meta_Public_Account_Privacy_Control_Proposal_EN.pdf) · [`Meta_Public_Account_Privacy_Control_Proposal_KO.pdf`](./Meta_Public_Account_Privacy_Control_Proposal_KO.pdf) |
-| **Date** | December 2026 |
+| **Date** | 12 December 2026 |
+| **Submitted** | 2026-12-12 (documents completed and archived; channel submission status in the Submission record below) |
 | **Length** | 15 pages (EN) · 17 pages (KO) |
 | **Language** | English and Korean editions of the same paper |
 | **Type** | Independent product and policy proposal, technical-paper format |
