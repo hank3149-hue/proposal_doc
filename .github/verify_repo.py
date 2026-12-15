@@ -27,7 +27,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 TIMELINE_HEADINGS = ("## Full timeline", "## 전체 타임라인")
-DETAIL_HEADINGS = ("## The 12 PDF proposals in detail", "## PDF 제안서 12종")
+# The detail table heading carries the number of PDF proposals, which grows with the archive
+# ("The 12 PDF proposals in detail" → "The 13 …"), so it is matched by pattern, not by literal.
+DETAIL_HEADING_RE = re.compile(r"^## (?:The \d+ PDF proposals in detail|PDF 제안서 \d+종)")
 REQUIRED = [
     "README.md",
     "README.ko.md",
@@ -58,12 +60,12 @@ def read(path: str) -> str | None:
     return p.read_text(encoding="utf-8", errors="replace")
 
 
-def table_rows(text: str, headings: tuple[str, ...]) -> list[list[str]]:
+def table_rows(text: str, headings: tuple[str, ...], pattern: re.Pattern | None = None) -> list[list[str]]:
     """Return data rows (cells) of the first table under one of these headings."""
     lines = text.splitlines()
     start = None
     for i, line in enumerate(lines):
-        if any(line.startswith(h) for h in headings):
+        if any(line.startswith(h) for h in headings) or (pattern is not None and pattern.match(line)):
             start = i + 1
             break
     if start is None:
@@ -186,7 +188,7 @@ def check_detail(rel: str, timeline: list[int]) -> None:
     text = read(rel)
     if text is None:
         return
-    rows = table_rows(text, DETAIL_HEADINGS)
+    rows = table_rows(text, (), DETAIL_HEADING_RE)
     nums = []
     for row in rows:
         m = re.match(r"^(\d{1,3})$", row[0]) if row else None
