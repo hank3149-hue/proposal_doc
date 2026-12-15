@@ -1,6 +1,6 @@
 # Proposal Archive — Hankil Choi
 
-**Every independent engineering, policy and product proposal submitted to platforms and institutions — June 2019 to December 2026. 54 submissions:** 12 PDF proposals (16 documents, 337 pages) and 42 text-only proposals sent in the body of a mail. English and Korean.
+**Every independent engineering, policy and product proposal submitted to platforms and institutions — June 2019 to December 2026. 55 submissions:** 13 PDF proposals (17 documents, 386 pages) and 42 text-only proposals sent in the body of a mail. English and Korean.
 
 [한국어 버전은 여기 →](README.ko.md)
 
@@ -19,17 +19,18 @@ Every submission here was written and sent on my own initiative. None of them is
 
 ## Numbers and how to read the tables
 
-- **Numbers run from the oldest submission.** `01` = 2019-06-10, Kakao Brunch; `54` = 2026-12-12, Meta. A new proposal becomes `55`, `56` and appears as a new top row.
+- **Numbers run from the oldest submission.** `01` = 2019-06-10, Kakao Brunch; `55` = 2026-12-15, Parsec. A new proposal becomes `56`, `57` and appears as a new top row.
 - **The folder number is the table number.** `54-meta-instagram-threads/`, `53-openai-plus-thinking/` — the `#` in the table and the folder prefix are the same number.
-- **The table is displayed newest first.** The top row is the most recent submission (`54`, 2026-12-12), and the rows below run backwards in time to the first one (`01`, 2019-06-10).
+- **The table is displayed newest first.** The top row is the most recent submission (`55`, 2026-12-15), and the rows below run backwards in time to the first one (`01`, 2019-06-10).
 - **`Submitted`** is the date the proposal was actually sent (YYYY-MM-DD, Korea time). Where the time of day is known, it is in the folder README and at the top of the text file.
 - **An asterisk** (`2026-12-12*`) marks the date a document was completed; the state of its channel submissions is recorded in that folder.
 - **Compatibility copy:** `02-meta-instagram-threads/` remains only so that a link already sent to Meta keeps working. The canonical folder is `54-meta-instagram-threads/`.
 
-## Full timeline — 54 submissions (newest first)
+## Full timeline — 55 submissions (newest first)
 
 | # | Submitted | Recipient | What was proposed | Format | Document |
 |---|---|---|---|---|---|
+| 55 | 2026-12-15* | Parsec — Product, Engineering, Security and Trust | **Attended Android mobile hosting** — An enrolled phone appears in the desktop roster and is reached only after the owner's biometric host switch and the operating system's capture dialog, with input scoped to one application and failing closed, a local stop, and five kill conditions stated before the design | PDF 49 p · EN | [PDF](55-parsec-mobile-host/Parsec_Mobile_Host_Proposal_v1.0.pdf) |
 | 54 | 2026-12-12* | Meta — Instagram / Threads | **Three-level visibility for social-graph and like lists on public accounts** — Two visibility controls independent of account publicity — follower list and post-likes list — at Everyone / Followers only / Only me | PDF 15+17 p · EN/KO | [PDF](54-meta-instagram-threads/Meta_Public_Account_Privacy_Control_Proposal_EN.pdf) |
 | 53 | 2026-12-09 | OpenAI — ChatGPT | **Protect Advanced Chat as a paid entitlement** — Manage human-paced reasoning with a published rate ceiling outside the shared balance, keeping agentic workloads on explicit budgets | PDF 21 p · EN | [PDF](53-openai-plus-thinking/Protected_Advanced_Chat_Policy_Proposal.pdf) |
 | 52 | 2026-12-03 | Lulu Press | **Account security and creator experience at Lulu** — TOTP, passkeys, recovery codes and session management inside the existing Keycloak realm, plus a state-first publishing flow | PDF 27 p · EN | [PDF](52-lulu-account-security/Lulu_2FA_and_Creator_UX_Proposal_EN.pdf) |
@@ -87,12 +88,13 @@ Every submission here was written and sent on my own initiative. None of them is
 
 ---
 
-## The 12 PDF proposals in detail
+## The 13 PDF proposals in detail
 
 Displayed newest first like the timeline above; `#` is the same number.
 
 | # | Submitted | Target | Core problem addressed | Proposed architecture / intervention | Pages · language | Document |
 |---|---|---|---|---|---|---|
+| 55 | 2026-12-15* | **Parsec** — remote access, host side | Parsec's Android app is client-only by documented design, so a user can reach a workstation from a phone but not a phone from a workstation, and the reverse trip is served by a free competitor the user learned instead — the slot the free plan exists to hold | One narrow reversal, consent-first: an enrolled handset in the existing roster, capture only through the operating system's per-session dialog, a prominent host switch off by default behind a biometric or device credential (R15/R16), input as a separate grant enforced locally and failing closed on scope, a named banner and a local stop. Evidence graded `[verified]` / `[derived]` / `[proposed target]` / `[assumed]` / `[not run]`, five kill conditions tied to gates G0–G4, and a free personal-plan placement argued from Parsec's own licence text and unit economics (≈ USD 0.14 per active user-month, 1.7% break-even) | 49 p · EN | [PDF](55-parsec-mobile-host/Parsec_Mobile_Host_Proposal_v1.0.pdf) |
 | 54 | 2026-12-12* | **Meta** — Instagram / Threads | A public account exposes its content and its social graph through one switch, so a creator who wants public posts but private relationships must either go private and lose distribution or toggle public/private around every post; and hiding like counts left the list of accounts that liked a post fully visible | Two three-tier visibility controls independent of the account switch and of each other — follower/following list, and post liker list — each *Everyone · Followers only · Only me* with the default equal to current behaviour; one rendering gate, two stored fields, one settings screen; five objections answered with falsifying tests, a pre-registered 2 × 2 experiment and five-stage Go/No-Go gates | 15 p + 17 p · EN/KO | [PDF](54-meta-instagram-threads/Meta_Public_Account_Privacy_Control_Proposal_EN.pdf) · [PDF](54-meta-instagram-threads/Meta_Public_Account_Privacy_Control_Proposal_KO.pdf) |
 | 53 | 2026-12-09 | **OpenAI** — ChatGPT subscription policy | Plus subscribers spend a single shared token allowance on everything, so human-paced Medium and High reasoning depletes a balance and the user cannot plan around it | Separate *entitlement* from *budget*: Advanced Chat becomes a rate-based, published fair-use ceiling outside the allowance; Work, Codex, premium models and credits keep explicit budgeting. Includes service contract, engineering architecture, economic model, scenario analysis, roadmap, acceptance criteria | 21 p · EN | [PDF](53-openai-plus-thinking/Protected_Advanced_Chat_Policy_Proposal.pdf) |
 | 52 | 2026-12-03 | **Lulu Press, Inc.** — account security & creator UX (Support Ticket 964666) | Lulu publishes an MFA recommendation but the platform authenticates with an email address and one password; the publishing flow is a six-step wizard that never tells the author where the book actually stands | Four authentication modules inside the existing Keycloak realm (TOTP, WebAuthn/passkeys, recovery codes, session management) aligned to NIST SP 800-63B and OWASP ASVS, plus a status-first publishing interface; threat model, cost/return, risk table, configuration sketch | 27 p · EN | [PDF](52-lulu-account-security/Lulu_2FA_and_Creator_UX_Proposal_EN.pdf) |
