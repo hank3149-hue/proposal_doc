@@ -7,13 +7,13 @@
 | **Recipient** | Parsec — Product, Engineering, Security and Trust teams |
 | **Documents** | [`Parsec_Mobile_Host_Proposal_v1.0.pdf`](./Parsec_Mobile_Host_Proposal_v1.0.pdf) — 49 pages |
 | **Date** | 15 December 2026 |
-| **Submitted** | 2026-12-15* — the document was completed and archived on 15 December 2026; no channel submission has been made (see [Submission route](#submission-route-as-verified-on-15-december-2026)) |
+| **Submitted** | 2026-12-15 — both of Parsec's official channels were used on the author's instruction: support form at 18:21 KST, `security@parsec.app` at 18:22 KST (see [Submission route](#submission-route-as-verified-on-15-december-2026)) |
 | **Length** | 49 pages · B5/JIS 182 × 257 mm · 25 tables · 2 figures · 3 equations · 36 references |
 | **Language** | English |
 | **Type** | Independent engineering feature proposal, technical-paper format — not commissioned, not affiliated |
 | **Author** | Hankil Choi (Hank Choi), Master of Science, Sogang University Graduate School of Virtual Convergence |
 | **Status** | Independent. Not affiliated with, requested by or endorsed by Parsec, Unity, Sogang University or MIT. Stated on the first page of the document. |
-| **Submission record** | `Parsec_Mobile_Host_Proposal_v1.0.pdf`, 198,483 bytes, 49 pages, archived here 2026-12-15. As of this entry nothing has been sent to Parsec. |
+| **Submission record** | 1) Support form `support.parsec.app/hc/en-us/requests/new` — *Get Help with Parsec Free*, category *General Inquiries*, subject “Independent feature proposal — attended Android mobile hosting (G0 feasibility review)”, attachment `Parsec_Mobile_Host_Proposal_v1.0.pdf` (198,483 bytes); the site returned “Your request was successfully submitted.” at 18:21 KST. The confirmation screen carried no ticket number, and no auto-reply had arrived by 18:45 KST. 2) Mail to `security@parsec.app` at 18:22 KST — subject “Security & Trust pre-review request — independent proposal for attended Android mobile hosting”, same attachment; Gmail message id `1a2790252e98f661`, confirmed in Sent with that recipient and the 198,483-byte attachment. No bounce and no reply at the time of writing. |
 
 ## The proposal in one sentence
 
@@ -89,7 +89,9 @@ Two TikZ figures (the logical architecture; the session state model), 25 tables,
 
 ## Submission route, as verified on 15 December 2026
 
-Parsec publishes no feature-request, partnership or engineering channel. The support form at `support.parsec.app` offers exactly four plan-based request types (*Free*, *Warp*, *Teams*, *Teams Enterprise*) and nothing else; `https://parsec.app/.well-known/security.txt` returns 404; and `security@parsec.app` is documented on the official security FAQ for vulnerability reports and security concerns. A draft message and an analysis of those routes were prepared with the document, and **no channel has been used**. Choosing among them — support form, the security address framed as a pre-review request, or a named person reached through a professional network — is the author's decision, and more than one at a time would read as a campaign rather than a proposal.
+Parsec publishes no feature-request, partnership or engineering channel. The support form at `support.parsec.app` offers exactly four plan-based request types (*Free*, *Warp*, *Teams*, *Teams Enterprise*) and nothing else; `https://parsec.app/.well-known/security.txt` returns 404; and `security@parsec.app` is documented on the official security FAQ for vulnerability reports and security concerns. The form's own note says consumer support runs through Discord and that the ticket form covers account issues, so the ticket was written as an inquiry that carries an explicit request to route it to Product, Engineering or Security and Trust.
+
+On the author's instruction, both of those channels were used on 15 December 2026, about a minute apart, with the same document and a framing written for each audience rather than one message copied twice. The support ticket (18:21 KST) presents the proposal and asks whether a G0 feasibility review is warranted. The mail to `security@parsec.app` (18:22 KST) opens by stating that it is not a vulnerability report but a request for a security and trust pre-review of an independent design, and for that audience summarises the threat model, the two independent gates, the Play-policy position and the free-tier boundary. A third route — a named person reached through a professional network — was not pursued. The draft message and the route analysis prepared with the document stay in the working package, not in this archive.
 
 ## Privacy note
 
