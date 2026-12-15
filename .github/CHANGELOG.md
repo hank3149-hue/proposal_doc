@@ -32,6 +32,7 @@
 
 | 날짜 | 구분 | 변경 요약 | 커밋 |
 |---|---|---|---|
+| 2026-12-15 | `[update]` | 55번 Parsec 제안 제출 완료 기록 — 지원 폼 `support.parsec.app`(Get Help with Parsec Free·General Inquiries, 18:21 KST)과 `security@parsec.app` 메일(18:22 KST) 두 채널 발송 사실, 접수 화면·보낸편지함 확인 결과를 폴더 README의 `Submitted`·`Submission record`·제출 경로 문단에 반영. 두 루트 README의 `2026-12-15*` 별표 제거 | 0535e6b |
 | 2026-12-15 | `[new]` | 55번 Parsec Android 모바일 호스트 제안(EN 49쪽) 추가 — 폴더·타임라인 맨 위 행·PDF 상세표 행과 두 README 수치(55건/13개/17종/386쪽) 갱신. 상세표 제목의 숫자를 패턴으로 찾도록 검증 스크립트 수정 | 1513fc4..8a3a315 |
 | 2026-12-12 | `[rules]` | 문서 체계 정리 — 규범을 `.github/REPO_GUIDE.md`, 기록을 `.github/CHANGELOG.md`로 이름을 바꾸고 중복 진입 문서를 제거. 공개할 필요 없는 내부 작업 기준(문서 조판·빌드 지침)을 걷어내고 남은 규칙을 일반 유지보수 기준으로 재작성. 두 README의 자동 로드 주석을 `MAINTAINER_GUIDE`로 교체, 검증 스크립트를 새 이름·표 형식에 맞춤 | 391030f |
 | 2026-12-12 | `[rules]` | 운영 규범·변경 기록·자동 로드 포인터 신설 — 번호 체계, README 최신순 정렬, 작성자 표기, PDF 보관, 개인정보 0건, 호환 링크 보존, 기록·검증 절차를 규범화. 저장소 자체 검증 스크립트 추가 | 61f6d2b |
